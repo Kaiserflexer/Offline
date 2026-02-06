@@ -1,0 +1,35 @@
+{
+  "id": "chapter_02",
+  "title": "Случайно",
+  "startNode": "sofia_ping",
+  "nodes": [
+    {
+      "id": "sofia_ping",
+      "messages": [
+        { "chatId": "you", "author": "you", "text": "Да. Привет, София." },
+        { "chatId": "sofia", "author": "them", "text": "Странно писать спустя годы." },
+        { "chatId": "unknown", "author": "them", "text": "Код дня: 2-4-2. Это дата или ритм?" }
+      ],
+      "choices": [
+        { "id": "s2_a", "label": "Ответить Софии честно", "next": "honest", "effects": { "sofia_closeness": 1, "warmth": 1 } },
+        { "id": "s2_b", "label": "Уйти в нейтральность", "next": "neutral", "effects": { "stress": -1 } }
+      ]
+    },
+    {
+      "id": "honest",
+      "messages": [
+        { "chatId": "you", "author": "you", "text": "Я тоже часто вспоминал. Просто не писал." },
+        { "chatId": "sofia", "author": "them", "text": "Спасибо. Это важнее, чем кажется." }
+      ],
+      "end": true
+    },
+    {
+      "id": "neutral",
+      "messages": [
+        { "chatId": "you", "author": "you", "text": "Бывает. Как ты?" },
+        { "chatId": "sofia", "author": "them", "text": "Нормально. Слишком взрослое слово." }
+      ],
+      "end": true
+    }
+  ]
+}
