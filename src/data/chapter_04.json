@@ -1,0 +1,42 @@
+{
+  "id": "chapter_04",
+  "title": "Разговор",
+  "startNode": "talk_start",
+  "nodes": [
+    {
+      "id": "talk_start",
+      "messages": [
+        { "chatId": "sofia", "author": "them", "text": "Почему мы тогда не договорили до конца?" }
+      ],
+      "choices": [
+        { "id": "t1", "label": "Честно признать страх", "next": "honesty", "effects": { "closure": 2, "sofia_closure": 2 } },
+        { "id": "t2", "label": "Уйти от темы", "next": "avoid", "effects": { "closure": -1, "stress": 1 } },
+        { "id": "t3", "label": "Холодно оборвать", "next": "cold", "effects": { "trust": -1, "sofia_closeness": -1 } }
+      ]
+    },
+    {
+      "id": "honesty",
+      "messages": [
+        { "chatId": "you", "author": "you", "text": "Я боялся быть честным и потерять тебя сразу." },
+        { "chatId": "sofia", "author": "them", "text": "Мы уже потеряли. Но сейчас хотя бы поняли." }
+      ],
+      "end": true
+    },
+    {
+      "id": "avoid",
+      "messages": [
+        { "chatId": "you", "author": "you", "text": "Не уверен, что это важно сейчас." },
+        { "chatId": "sofia", "author": "them", "text": "Для меня было важно. Ладно." }
+      ],
+      "end": true
+    },
+    {
+      "id": "cold",
+      "messages": [
+        { "chatId": "you", "author": "you", "text": "Прошлое в прошлом. Без разбора." },
+        { "chatId": "sofia", "author": "them", "text": "Поняла. Береги себя." }
+      ],
+      "end": true
+    }
+  ]
+}

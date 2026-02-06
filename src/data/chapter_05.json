@@ -1,0 +1,39 @@
+{
+  "id": "chapter_05",
+  "title": "Offline",
+  "startNode": "epilogue_gate",
+  "nodes": [
+    {
+      "id": "epilogue_gate",
+      "conditionals": [
+        { "conditions": [{ "stat": "closure", "op": "gte", "value": 2 }], "next": "soft_end" }
+      ],
+      "next": "quiet_end"
+    },
+    {
+      "id": "soft_end",
+      "messages": [
+        { "chatId": "sofia", "author": "them", "text": "Через месяцы: спасибо за тот разговор." },
+        { "chatId": "marina", "author": "them", "text": "Мы справились. Я теперь реже пишу в ночи." }
+      ],
+      "end": true,
+      "after": [
+        "Sofia: фото профиля у моря, статус 'иногда offline — это забота'.",
+        "Kirill: отвечает реже, но уже без паники.",
+        "Marina: чат в архиве, последнее: 'спасибо, что слышал'."
+      ]
+    },
+    {
+      "id": "quiet_end",
+      "messages": [
+        { "chatId": "unknown", "author": "them", "text": "Иногда молчание — тоже ответ." }
+      ],
+      "end": true,
+      "after": [
+        "Sofia: 'была в сети давно'.",
+        "Kirill: иногда пишет ночью, но уже короче.",
+        "Marina: сменила аватар, чат удален из избранного."
+      ]
+    }
+  ]
+}

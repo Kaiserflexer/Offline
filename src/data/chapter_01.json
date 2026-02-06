@@ -1,0 +1,36 @@
+{
+  "id": "chapter_01",
+  "title": "В сети",
+  "startNode": "intro",
+  "nodes": [
+    {
+      "id": "intro",
+      "messages": [
+        { "chatId": "kirill", "author": "them", "text": "Привет... не могу уснуть перед экзаменом." },
+        { "chatId": "marina", "author": "them", "text": "Я снова одна с ребенком. Можно просто поговорить?" }
+      ],
+      "choices": [
+        { "id": "c1", "label": "Поддержать Кирилла", "next": "kirill_support", "effects": { "trust": 1, "stress": 1 } },
+        { "id": "c2", "label": "Выслушать Марину", "next": "marina_support", "effects": { "warmth": 1, "stress": 1 } }
+      ]
+    },
+    {
+      "id": "kirill_support",
+      "messages": [
+        { "chatId": "kirill", "author": "you", "text": "Давай по шагам: дыхание, вода, три простых вопроса." },
+        { "chatId": "kirill", "author": "them", "text": "Спасибо. Кажется, я выдохнул." },
+        { "chatId": "sofia", "author": "them", "text": "Это всё ещё твой номер?.." }
+      ],
+      "end": true
+    },
+    {
+      "id": "marina_support",
+      "messages": [
+        { "chatId": "marina", "author": "you", "text": "Я здесь. Расскажи, как прошел день." },
+        { "chatId": "marina", "author": "them", "text": "Тяжело, но спасибо, что не торопишь." },
+        { "chatId": "sofia", "author": "them", "text": "Это всё ещё твой номер?.." }
+      ],
+      "end": true
+    }
+  ]
+}

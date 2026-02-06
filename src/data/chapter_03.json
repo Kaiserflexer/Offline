@@ -1,0 +1,35 @@
+{
+  "id": "chapter_03",
+  "title": "Слишком много сообщений",
+  "startNode": "rush",
+  "nodes": [
+    {
+      "id": "rush",
+      "messages": [
+        { "chatId": "kirill", "author": "them", "text": "Ты здесь? Я паникую снова." },
+        { "chatId": "marina", "author": "them", "text": "У сына температура, я сорвалась." },
+        { "chatId": "sofia", "author": "them", "text": "Можно личный вопрос: ты счастлив сейчас?" }
+      ],
+      "choices": [
+        { "id": "r1", "label": "Сначала Кирилл", "next": "kirill_first", "effects": { "trust": 1, "stress": 1 } },
+        { "id": "r2", "label": "Сначала Марина", "next": "marina_first", "effects": { "warmth": 1 } }
+      ]
+    },
+    {
+      "id": "kirill_first",
+      "messages": [
+        { "chatId": "you", "author": "you", "text": "Кирилл, закрепимся: назови 5 предметов вокруг." },
+        { "chatId": "kirill", "author": "them", "text": "Ок... сработало. Извини." }
+      ],
+      "end": true
+    },
+    {
+      "id": "marina_first",
+      "messages": [
+        { "chatId": "you", "author": "you", "text": "Марина, ты не плохая мама. Ты устала." },
+        { "chatId": "marina", "author": "them", "text": "Я расплакалась. Спасибо." }
+      ],
+      "end": true
+    }
+  ]
+}
